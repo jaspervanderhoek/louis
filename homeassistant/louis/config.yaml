@@ -35,7 +35,7 @@ schema:
     description: Applies to typed search when youtube_api_key is set (none, moderate, strict).
     optional: true
     default: moderate
-    select:
+    list:
       none: None
       moderate: Moderate
       strict: Strict
